@@ -1,50 +1,30 @@
-# Welcome to your Expo app 👋
+# RunTracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile focado em controle de pace em tempo real para corredores.
 
-## Get started
+## 🎯 Proposta
 
-1. Install dependencies
+O objetivo do RunTracker é ajudar corredores a manterem o ritmo ideal durante treinos, oferecendo alertas em tempo real quando o pace sai da zona alvo.
 
-   ```bash
-   npm install
-   ```
+Diferente de apps focados apenas em registro, o foco principal aqui é disciplina de ritmo.
 
-2. Start the app
+## 🚀 Funcionalidades planejadas
 
-   ```bash
-   npx expo start
-   ```
+- Definição de pace alvo
+- Alertas quando sair da faixa de pace
+- Treinos intervalados com múltiplos paces
+- Histórico de treinos
+- Evolução de consistência
 
-In the output, you'll find options to open the app in a
+## 🛠 Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- React Native
+- Expo
+- TypeScript
+- Git Flow simplificado (main / dev / feature)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## 📦 Rodando o projeto
 
 ```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+npm install
+npx expo start
